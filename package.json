@@ -1,0 +1,22 @@
+{
+  "name": "ksense-takehome",
+  "version": "1.0.0",
+  "description": "DemoMed Healthcare API Assessment - Patient Risk Scoring and Submission Tool",
+  "main": "src/assessment.js",
+  "scripts": {
+    "start": "node src/assessment.js"
+  },
+  "keywords": [
+    "demomed",
+    "healthcare",
+    "api",
+    "risk-scoring",
+    "ksense"
+  ],
+  "author": "Kayla Lewis",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.0.3",
+    "node-fetch": "^2.6.7"
+  }
+}
