@@ -21,7 +21,9 @@ function isInvalidAge(age) {
     age === null ||
     age === undefined ||
     typeof age !== 'number' ||
-    Number.isNaN(age)
+    Number.isNaN(age) ||
+    age < 0 ||
+    age > 120
   );
 }
 

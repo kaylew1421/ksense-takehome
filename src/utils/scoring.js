@@ -1,5 +1,5 @@
 function parseBP(bpString) {
-  // Check for missing, null, or non-string input
+
   if (
     typeof bpString !== 'string' ||
     !bpString.includes('/') ||
@@ -12,7 +12,6 @@ function parseBP(bpString) {
   const systolic = parseInt(sys);
   const diastolic = parseInt(dia);
 
-  // Handle malformed numeric values
   if (isNaN(systolic) || isNaN(diastolic)) return 0;
 
   if (systolic >= 140 || diastolic >= 90) return 4;

@@ -55,7 +55,6 @@ async function fetchAllPatients(apiKey) {
 
     const data = await fetchWithRetry(url, apiKey);
 
-    // Accept either "data" or "patients" array
     const pageData = Array.isArray(data?.data)
       ? data.data
       : Array.isArray(data?.patients)
@@ -69,7 +68,6 @@ async function fetchAllPatients(apiKey) {
 
     patients.push(...pageData);
 
-    // Handle pagination info
     if (data.pagination?.hasNext !== undefined) {
       hasNext = data.pagination.hasNext;
     } else if (typeof data.total_records === 'number') {
